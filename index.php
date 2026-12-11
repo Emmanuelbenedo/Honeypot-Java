@@ -102,7 +102,6 @@
           <h3>Gophish</h3>
           <p>Platform for simulating phishing campaigns.</p>
         </div>
-        <p class="center">Continue to visit <strong><a href="index1.php">Blue Team</a></strong></p>
 
       </div>
     </section>
