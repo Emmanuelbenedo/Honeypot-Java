@@ -27,18 +27,6 @@ User ──► login.php ──► normal login
 Attacker ───────► Honeypot (Java, port 8081) ──► fake data + logs
 ```
 
-## Project structure
-
-```
-├── database.sql     # MySQL schema (users, login_attempts)
-├── login.php        # Login + failed-attempt counter
-├── register.php     # Registration
-├── index.php        # Protected page
-├── style.css
-├── Honeypot.java    # Standalone honeypot server
-└── LICENSE
-```
-
 ## Requirements
 
 - [XAMPP](https://www.apachefriends.org/) (Apache + MySQL + PHP 8+)
