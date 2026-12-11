@@ -82,4 +82,4 @@ Pull requests are welcome. For major changes, open an issue first.
 
 ## License
 
-[LICENSE.md](LICENSE)
+[LICENSE](LICENSE.md)
